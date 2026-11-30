@@ -1,0 +1,6 @@
+status: 200
+elapsed: 0.123s
+
+{
+  "token": "fc8980ebbee2146"
+}
