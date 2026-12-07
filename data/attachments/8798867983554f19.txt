@@ -1,0 +1,6 @@
+status: 200
+elapsed: 0.033s
+
+{
+  "token": "296fd0499a1bec2"
+}

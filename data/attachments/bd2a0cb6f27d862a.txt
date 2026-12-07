@@ -1,6 +1,0 @@
-status: 200
-elapsed: 0.038s
-
-{
-  "token": "ba76ef6e2dce718"
-}
