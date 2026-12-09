@@ -1,6 +1,0 @@
-status: 200
-elapsed: 0.202s
-
-{
-  "reason": "Bad credentials"
-}

@@ -1,0 +1,13 @@
+status: 200
+elapsed: 0.037s
+
+{
+  "firstname": "Sally",
+  "lastname": "Ericsson",
+  "totalprice": 957,
+  "depositpaid": false,
+  "bookingdates": {
+    "checkin": "2021-01-08",
+    "checkout": "2021-03-24"
+  }
+}
