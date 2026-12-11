@@ -1,0 +1,14 @@
+status: 200
+elapsed: 0.075s
+
+{
+  "firstname": "Mary",
+  "lastname": "Ericsson",
+  "totalprice": 724,
+  "depositpaid": false,
+  "bookingdates": {
+    "checkin": "2020-04-23",
+    "checkout": "2023-06-07"
+  },
+  "additionalneeds": "Breakfast"
+}
