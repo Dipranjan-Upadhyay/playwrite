@@ -1,3 +1,0 @@
-PATCH https://restful-booker.herokuapp.com/booking/3497
-params: None
-body: {'additionalneeds': 'Dinner'}
