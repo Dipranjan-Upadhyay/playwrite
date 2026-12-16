@@ -1,0 +1,14 @@
+status: 200
+elapsed: 0.081s
+
+{
+  "firstname": "Mary",
+  "lastname": "Jones",
+  "totalprice": 808,
+  "depositpaid": true,
+  "bookingdates": {
+    "checkin": "2021-07-13",
+    "checkout": "2022-11-10"
+  },
+  "additionalneeds": "Breakfast"
+}

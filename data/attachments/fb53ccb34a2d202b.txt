@@ -1,4 +1,0 @@
-status: 400
-elapsed: 0.063s
-
-Bad Request
