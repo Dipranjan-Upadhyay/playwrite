@@ -1,0 +1,14 @@
+status: 200
+elapsed: 0.027s
+
+{
+  "firstname": "Susan",
+  "lastname": "Jackson",
+  "totalprice": 301,
+  "depositpaid": true,
+  "bookingdates": {
+    "checkin": "2018-06-17",
+    "checkout": "2025-10-10"
+  },
+  "additionalneeds": "Breakfast"
+}
