@@ -1,0 +1,13 @@
+status: 200
+elapsed: 0.037s
+
+{
+  "firstname": "Jim",
+  "lastname": "Wilson",
+  "totalprice": 386,
+  "depositpaid": true,
+  "bookingdates": {
+    "checkin": "2020-04-24",
+    "checkout": "2023-11-29"
+  }
+}
