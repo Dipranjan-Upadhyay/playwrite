@@ -1,3 +1,0 @@
-PATCH https://restful-booker.herokuapp.com/booking/909
-params: None
-body: {'firstname': 'Hacker'}
