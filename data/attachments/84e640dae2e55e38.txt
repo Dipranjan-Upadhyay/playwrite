@@ -1,0 +1,14 @@
+status: 200
+elapsed: 0.070s
+
+{
+  "firstname": "Mark",
+  "lastname": "Jones",
+  "totalprice": 408,
+  "depositpaid": false,
+  "bookingdates": {
+    "checkin": "2024-07-13",
+    "checkout": "2025-04-27"
+  },
+  "additionalneeds": "Breakfast"
+}
