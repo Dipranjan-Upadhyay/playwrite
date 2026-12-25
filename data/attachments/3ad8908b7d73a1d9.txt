@@ -1,0 +1,6 @@
+status: 200
+elapsed: 0.003s
+
+{
+  "token": "c330658d88f1e7c"
+}
