@@ -1,0 +1,149 @@
+status: 200
+elapsed: 0.004s
+
+[
+  {
+    "bookingid": 12
+  },
+  {
+    "bookingid": 22
+  },
+  {
+    "bookingid": 31
+  },
+  {
+    "bookingid": 32
+  },
+  {
+    "bookingid": 40
+  },
+  {
+    "bookingid": 46
+  },
+  {
+    "bookingid": 50
+  },
+  {
+    "bookingid": 53
+  },
+  {
+    "bookingid": 57
+  },
+  {
+    "bookingid": 62
+  },
+  {
+    "bookingid": 71
+  },
+  {
+    "bookingid": 77
+  },
+  {
+    "bookingid": 119
+  },
+  {
+    "bookingid": 219
+  },
+  {
+    "bookingid": 328
+  },
+  {
+    "bookingid": 408
+  },
+  {
+    "bookingid": 496
+  },
+  {
+    "bookingid": 585
+  },
+  {
+    "bookingid": 673
+  },
+  {
+    "bookingid": 752
+  },
+  {
+    "bookingid": 864
+  },
+  {
+    "bookingid": 947
+  },
+  {
+    "bookingid": 1031
+  },
+  {
+    "bookingid": 1122
+  },
+  {
+    "bookingid": 1215
+  },
+  {
+    "bookingid": 1296
+  },
+  {
+    "bookingid": 1386
+  },
+  {
+    "bookingid": 1467
+  },
+  {
+    "bookingid": 1560
+  },
+  {
+    "bookingid": 1652
+  },
+  {
+    "bookingid": 1739
+  },
+  {
+    "bookingid": 1832
+  },
+  {
+    "bookingid": 1922
+  },
+  {
+    "bookingid": 2042
+  },
+  {
+    "bookingid": 2142
+  },
+  {
+    "bookingid": 2256
+  },
+  {
+    "bookingid": 2378
+  },
+  {
+    "bookingid": 2460
+  },
+  {
+    "bookingid": 2521
+  },
+  {
+    "bookingid": 2639
+  },
+  {
+    "bookingid": 2767
+  },
+  {
+    "bookingid": 2882
+  },
+  {
+    "bookingid": 2979
+  },
+  {
+    "bookingid": 3059
+  },
+  {
+    "bookingid": 3147
+  },
+  {
+    "bookingid": 3260
+  },
+  {
+    "bookingid": 3300
+  },
+  {
+    "bookingid": 3304
+  }
+]
