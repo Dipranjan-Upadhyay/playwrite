@@ -1,0 +1,13 @@
+status: 200
+elapsed: 0.087s
+
+{
+  "firstname": "Eric",
+  "lastname": "Smith",
+  "totalprice": 781,
+  "depositpaid": false,
+  "bookingdates": {
+    "checkin": "2016-08-08",
+    "checkout": "2023-01-13"
+  }
+}

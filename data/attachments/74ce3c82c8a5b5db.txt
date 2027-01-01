@@ -1,0 +1,3 @@
+DELETE https://restful-booker.herokuapp.com/booking/2034
+params: None
+body: None
